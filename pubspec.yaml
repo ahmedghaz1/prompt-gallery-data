@@ -1,0 +1,108 @@
+name: product_management_app
+description: تطبيق إدارة المنتجات المتقدم - Advanced Product Management App
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Design
+  cupertino_icons: ^1.0.6
+  flutter_localizations:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  lottie: ^2.7.0
+  shimmer: ^3.0.0
+  flutter_staggered_animations: ^1.1.1
+  flutter_animate: ^4.3.0
+  
+  # State Management
+  provider: ^6.1.1
+  riverpod: ^2.4.9
+  flutter_riverpod: ^2.4.9
+  
+  # Database & Storage
+  sqflite: ^2.3.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  
+  # HTTP & API
+  http: ^1.1.2
+  dio: ^5.4.0
+  connectivity_plus: ^5.0.2
+  
+  # Image & File Handling
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  file_picker: ^6.1.1
+  path: ^1.8.3
+  
+  # Charts & Analytics
+  fl_chart: ^0.66.0
+  syncfusion_flutter_charts: ^23.2.7
+  syncfusion_flutter_core: ^23.2.7
+  
+  # PDF & Export
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  excel: ^4.0.6
+  
+  # Barcode & QR
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.6
+  barcode_widget: ^2.0.4
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.2
+  permission_handler: ^11.1.0
+  
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.2.1
+  equatable: ^2.0.5
+  json_annotation: ^4.8.1
+  collection: ^1.17.2
+  
+  # Security
+  crypto: ^3.0.3
+  encrypt: ^5.0.1
+  
+  # Performance
+  flutter_native_splash: ^2.3.7
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+  
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Medium.ttf
+          weight: 500
