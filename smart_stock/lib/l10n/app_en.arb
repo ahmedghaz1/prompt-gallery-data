@@ -1,0 +1,15 @@
+{
+  "appTitle": "SmartStock",
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "newProduct": "New Product",
+  "editProduct": "Edit Product",
+  "name": "Name",
+  "sku": "SKU",
+  "barcode": "Barcode",
+  "category": "Category",
+  "price": "Price",
+  "stock": "Stock",
+  "save": "Save",
+  "searchHint": "Search by name, SKU, barcode"
+}

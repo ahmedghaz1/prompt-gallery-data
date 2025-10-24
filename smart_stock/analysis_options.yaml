@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_final_locals: true
+    always_declare_return_types: true
+    prefer_single_quotes: true
+    avoid_print: true
+    directives_ordering: true
+    prefer_relative_imports: true
