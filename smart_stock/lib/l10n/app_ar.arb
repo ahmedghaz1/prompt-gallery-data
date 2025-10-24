@@ -1,0 +1,15 @@
+{
+  "appTitle": "SmartStock",
+  "dashboard": "لوحة التحكم",
+  "products": "المنتجات",
+  "newProduct": "منتج جديد",
+  "editProduct": "تعديل منتج",
+  "name": "الاسم",
+  "sku": "الكود (SKU)",
+  "barcode": "الباركود",
+  "category": "الفئة",
+  "price": "السعر",
+  "stock": "المخزون",
+  "save": "حفظ",
+  "searchHint": "ابحث بالاسم، الكود، الباركود"
+}

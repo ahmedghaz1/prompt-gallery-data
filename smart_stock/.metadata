@@ -1,0 +1,9 @@
+# This is a placeholder metadata file to simulate Flutter project structure for VS Code.
+project_type: app
+platforms:
+  - android
+  - ios
+  - linux
+  - macos
+  - windows
+  - web
